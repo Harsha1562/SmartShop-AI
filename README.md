@@ -98,7 +98,7 @@ Create a `.env` file in the project root:
 
 ```env
 DB_HOST=localhost
-DB_USER=root
+DB_USER=your_mysql_username
 DB_PASSWORD=your_mysql_password
 DB_NAME=smartshop_ai
 ```
